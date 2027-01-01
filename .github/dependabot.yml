@@ -1,6 +1,7 @@
 version: 2
 updates:
   - package-ecosystem: npm
+    open-pull-requests-limit: 0
     directory: /
     schedule:
       interval: weekly
@@ -9,4 +10,3 @@ updates:
         update-types:
           - minor
           - patch
-    open-pull-requests-limit: 10
